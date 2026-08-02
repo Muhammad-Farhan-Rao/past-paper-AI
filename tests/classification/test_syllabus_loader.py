@@ -1,5 +1,5 @@
-from app.core.config import BASE_DIR
 from app.classification.syllabus_loader import SyllabusLoader
+from app.core.config import BASE_DIR
 
 loader = SyllabusLoader()
 

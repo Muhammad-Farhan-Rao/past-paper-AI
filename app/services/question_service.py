@@ -5,6 +5,7 @@ from app.ingestion.pdf_reader import PDFReader
 from app.segmentation.question_segmenter import QuestionSegmenter
 from app.utils.logger import logger
 
+
 class QuestionService:
 
     def __init__(self):

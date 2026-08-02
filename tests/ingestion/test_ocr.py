@@ -1,6 +1,7 @@
+import fitz
+
 from app.core.config import RAW_DATA_DIR
 from app.ingestion.pdf_reader import PDFReader
-import fitz
 
 doc = fitz.open(RAW_DATA_DIR / "Math_2024_Annual.pdf")
 print("Total PDF Pages:", len(doc))

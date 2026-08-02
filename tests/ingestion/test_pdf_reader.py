@@ -1,11 +1,7 @@
-from pathlib import Path
-
-from app.ingestion.pdf_reader import PDFReader
-
-from app.core.config import RAW_DATA_DIR
-
-from app.ingestion.json_exporter import JSONExporter
 from app.core.config import PROCESSED_DATA_DIR
+from app.core.config import RAW_DATA_DIR
+from app.ingestion.json_exporter import JSONExporter
+from app.ingestion.pdf_reader import PDFReader
 
 pdf_path = RAW_DATA_DIR / "Math_2024_Annual.pdf"
 

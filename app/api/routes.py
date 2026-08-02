@@ -1,19 +1,20 @@
+import shutil
+from typing import Optional
+
 from fastapi import APIRouter
+from fastapi import Query
+from fastapi import UploadFile, File
+
 from app.core.config import RAW_DATA_DIR
 from app.ingestion.pdf_reader import PDFReader
-from app.segmentation.question_segmenter import QuestionSegmenter
-from app.similarity.vectorizer import QuestionVectorizer
-from app.similarity.similarity_engine import SimilarityEngine
-from fastapi import UploadFile, File
-from pathlib import Path
-from fastapi import Query
-from typing import Optional
-from app.services.service_container import question_service
+from app.schemas.question_schema import QuestionSchema
 from app.schemas.stats_schema import StatsSchema
 from app.schemas.upload_response_schema import UploadResponseSchema
-from app.schemas.question_schema import QuestionSchema
+from app.services.service_container import question_service
+from app.similarity.similarity_engine import SimilarityEngine
+from app.similarity.vectorizer import QuestionVectorizer
 from app.utils.logger import logger
-import shutil
+
 router = APIRouter()
 
 

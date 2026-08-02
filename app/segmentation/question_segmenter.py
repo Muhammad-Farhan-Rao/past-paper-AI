@@ -1,10 +1,12 @@
 import re
 from typing import List
-from app.utils.id_generator import IdGenerator
+
+from app.domain.page import Page
 from app.domain.question import Question
 from app.metadata.filename_parser import FilenameParser
-from app.domain.page import Page
+from app.utils.id_generator import IdGenerator
 from app.utils.logger import logger
+
 
 class QuestionSegmenter:
 

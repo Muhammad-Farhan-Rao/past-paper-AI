@@ -5,12 +5,14 @@ Responsibility:
 Read a PDF file and return a list of Page objects.
 """
 
-from app.utils.logger import logger
-import fitz  # PyMuPDF
 from pathlib import Path
-from app.domain.page import Page
 
+import fitz  # PyMuPDF
+
+from app.domain.page import Page
 from app.ingestion.ocr_service import OCRService
+from app.utils.logger import logger
+
 
 class PDFReader:
 

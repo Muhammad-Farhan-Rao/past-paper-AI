@@ -1,6 +1,7 @@
 from fastapi import FastAPI
-from app.exceptions.handlers import register_exception_handlers
+
 from app.api.routes import router
+from app.exceptions.handlers import register_exception_handlers
 
 app = FastAPI(
     title="Past Paper AI Backend",

@@ -1,9 +1,9 @@
 import json
 from dataclasses import asdict
 from pathlib import Path
-from app.utils.logger import logger
 
 from app.domain.question import Question
+from app.utils.logger import logger
 
 
 class QuestionExporter:

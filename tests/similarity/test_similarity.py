@@ -1,8 +1,8 @@
 from app.core.config import RAW_DATA_DIR
 from app.ingestion.pdf_reader import PDFReader
 from app.segmentation.question_segmenter import QuestionSegmenter
-from app.similarity.vectorizer import QuestionVectorizer
 from app.similarity.similarity_engine import SimilarityEngine
+from app.similarity.vectorizer import QuestionVectorizer
 
 reader = PDFReader()
 pages = reader.read(RAW_DATA_DIR / "Math_2024_Annual_Text.pdf")
