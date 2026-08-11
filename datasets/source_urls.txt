@@ -1,0 +1,27 @@
+# Source information
+
+Math_2022_Annual_Text.pdf
+Source: Uploaded PDF / project dataset
+Board: BISE Lahore
+Year: 2022
+
+Math_2023_Annual_Text.pdf
+Source: Uploaded PDF / project dataset
+Board: BISE Lahore
+Year: 2023
+
+Math_2024_Annual_Text.pdf
+Source: Uploaded PDF / project dataset
+Board: BISE Lahore
+Year: 2024
+
+Math_2025_Annual_Text.pdf
+Source: Uploaded PDF / project datasetunreadable
+Board: BISE Lahore
+Year: 2025
+
+Math_2026_Annual_Text.pdf
+Source: Synthetic testing paper
+Board: Lahore Board format
+Year: 2026
+Status: NOT AN OFFICIAL BISE Lahore paper

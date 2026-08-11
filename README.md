@@ -70,20 +70,68 @@ resources/
 
 tests/
 
-## Run
+# Installation
 
 ```bash
-git clone YOUR_GITHUB_LINK
+git clone <repo>
 
-cd past-paper-ai
+cd past-paper-AI
 
 python -m venv .venv
 
 .venv\Scripts\activate
 
 pip install -r requirements.txt
+```
 
+---
+
+# Environment
+
+Copy
+
+```
+.env.example
+```
+
+to
+
+```
+.env
+```
+
+---
+
+# Run
+
+```bash
 uvicorn app.main:app --reload
+```
+
+---
+
+# Tests
+
+```bash
+pytest
+```
+
+---
+
+# OCR
+
+Install Tesseract OCR
+
+Add its path in
+
+```
+.env
+```
+
+Example
+
+```
+TESSERACT_PATH=C:\Program Files\Tesseract-OCR\tesseract.exe
 ```
 
 ## API

@@ -12,6 +12,6 @@ matcher = KeywordMatcher()
 
 question = "What is meant by radical equation?"
 
-result = matcher.match(question, syllabus)
+result = matcher.classify(question, syllabus)
 
 print(result)

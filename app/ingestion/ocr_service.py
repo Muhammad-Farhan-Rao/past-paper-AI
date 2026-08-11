@@ -5,9 +5,10 @@ import fitz
 import pytesseract
 from PIL import Image
 
-pytesseract.pytesseract.tesseract_cmd = (
-    r"C:\Program Files\Tesseract-OCR\tesseract.exe"
-)
+from app.config.settings import TESSERACT_PATH
+
+if TESSERACT_PATH:
+    pytesseract.pytesseract.tesseract_cmd = TESSERACT_PATH
 
 
 class OCRService:
@@ -24,11 +25,7 @@ class OCRService:
 
             image = Image.open(BytesIO(pix.tobytes("png")))
 
-            text = pytesseract.image_to_string(
-                image,
-                lang="eng",
-                config="--psm 6"
-            )
+            text = pytesseract.image_to_string(image, lang="eng", config="--psm 6")
 
             print("OCR Length:", len(text))
 

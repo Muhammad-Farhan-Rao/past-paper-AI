@@ -1,7 +1,11 @@
+import os
+
 import pytesseract
+from dotenv import load_dotenv
 
-pytesseract.pytesseract.tesseract_cmd = (
-    r"C:\Program Files\Tesseract-OCR\tesseract.exe"
-)
+load_dotenv()
 
-print(pytesseract.get_tesseract_version())
+tesseract_path = os.getenv("TESSERACT_PATH")
+
+if tesseract_path:
+    pytesseract.pytesseract.tesseract_cmd = tesseract_path

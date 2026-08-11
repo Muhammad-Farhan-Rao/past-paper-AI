@@ -1,9 +1,10 @@
 from app.classification.base_classifier import BaseClassifier
+from app.classification.models import ClassificationResult
 
 
 class KeywordMatcher(BaseClassifier):
 
-    def match(self, question_text: str, syllabus: dict) -> BaseClassifier:
+    def classify(self, question_text: str, syllabus: dict) -> BaseClassifier:
 
         question = question_text.lower()
 
@@ -27,8 +28,6 @@ class KeywordMatcher(BaseClassifier):
 
         confidence = min(best_score / 3, 1.0)
 
-        return BaseClassifier(
-            chapter=best_chapter,
-            topic=best_topic,
-            confidence=confidence
+        return ClassificationResult(
+            chapter=best_chapter, topic=best_topic, confidence=confidence
         )
